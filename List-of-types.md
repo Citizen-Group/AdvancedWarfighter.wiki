@@ -26,16 +26,16 @@
 * Information Markers
 = Types of map elements
 * Units/Objects
-** Game units
-*** Human, AI or empty
-** Game objects, static or obtainable
-** Bundled special objects
-*** Strategic points, capture and hold areas.
-* Group
+    * Game units
+         * Human, AI or empty
+    * Game objects, static or obtainable
+    * Bundled special objects
+        * Strategic points, capture and hold areas.
+* Groups
 * Waypoints
 * Triggers
-* Code
-* Scripts
-* Zones
-** Flags
+    * Code
+    * Scripts
+    * Zones
+    * Flags
 * Map Markers

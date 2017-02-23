@@ -1,22 +1,25 @@
-=Types of Sides
-==Left, Right, Neutral, Rebels and Bandits
+# Types of Sides
+##Left, Right, Neutral, Rebels and Bandits
 * Left – BlueFor, Friendly
 * Right – RedFor/Opfor, Hostile
 * Neutral – GreenFor/Not involved
 * Rebels – Hostile Involved, against all
 * Bandits – AI Hostile, against all.
-=Affiliation Types
+
+#Affiliation Types
 * Ethnicity
 * Religion
 * Nationality
 * Functional Group
-=Holdings
+
+#Holdings
 * Equipment/Gear
 * Facilities/Places
 * Organizations/Group ownership
 * Personnel/People ownership
 * Supplies/Resources
-=Types of things
+
+#Types of things
 * Building
 * Unit
 * Targets
@@ -31,8 +34,8 @@
 * Group
 * Waypoints
 * Triggers
-** Code
-** Scripts
-** Zones
+* Code
+* Scripts
+* Zones
 ** Flags
 * Map Markers

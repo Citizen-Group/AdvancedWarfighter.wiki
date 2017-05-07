@@ -51,5 +51,5 @@ Open direct communication with a single unit.
 ## Communication Modules
 In Advanced Warfighter standard and non standard communication is provided though a series of modules. 
 
-> The full list of communication modules can be found [[/Modules#Communication|here]]
+> The full list of communication modules can be found [[here|Modules#communication]]
 

@@ -1,5 +1,5 @@
-Welcome to the AdvancedWarfighter wiki.
+Welcome to the Advanced Warfighter wiki.
 
-This wiki will be developed to describe the game of AWF for development, training and testing purposes. 
+This wiki  provides the overview regarding the Advanced Warfighter video game, command and control software system and the various sub systems. 
 
-The contents of this wiki will be used to update the website closer to release. Content changes as development progresses.
+> This is a living document. The contents of this wiki will continually be updated as the development progresses.
